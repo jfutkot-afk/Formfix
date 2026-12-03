@@ -1,0 +1,65 @@
+/* ============ FormFix – light, soft theme (active when <html> has class "theme-light") ============ */
+html.theme-light {
+  --black: #f6f4f0;        /* page background: soft warm off-white */
+  --black-2: #ffffff;      /* cards */
+  --black-3: #f0ede8;      /* inner tiles */
+  --line: rgba(20, 22, 28, 0.06);
+  --white: #1a1d24;        /* main text */
+  --muted: #5d6473;        /* secondary text */
+  --blue-light: #1f5fd6;   /* accent text / links */
+  --red-glow: rgba(229, 35, 47, 0.25);
+  --blue-glow: rgba(46, 123, 255, 0.22);
+}
+html.theme-light body { background-color: var(--black); }
+
+/* Header, mobile menu, footer */
+html.theme-light .site-header { background: rgba(246, 244, 240, 0.86); }
+html.theme-light .site-footer { background: #efece7; }
+@media (max-width: 900px) { html.theme-light .nav { background: rgba(246, 244, 240, 0.98); } }
+html.theme-light .menu-toggle { color: var(--white); border-color: rgba(20, 22, 28, .15); }
+html.theme-light .lang-switch { background: #fff; border-color: rgba(20, 22, 28, .12); }
+
+/* Hero keeps its photo: text stays light on the dark image */
+html.theme-light .hero h1, html.theme-light .hero .subtitle { color: #fff; }
+html.theme-light .hero .lead { color: #dde2ea; }
+html.theme-light .hero .eyebrow { color: #8fc1ff; }
+html.theme-light .hero .btn-ghost { color: #fff; }
+html.theme-light .hero::before {
+  background:
+    radial-gradient(ellipse at 15% 30%, rgba(229,35,47,.25), transparent 55%),
+    radial-gradient(ellipse at 85% 80%, rgba(46,123,255,.25), transparent 55%),
+    linear-gradient(180deg, rgba(10,12,18,.45), rgba(10,12,18,.75));
+}
+
+/* Cards and panels: white with soft shadows instead of glow */
+html.theme-light .card,
+html.theme-light .persona,
+html.theme-light .contact-card,
+html.theme-light .package,
+html.theme-light .offices-panel {
+  background: #fff; border-color: rgba(20, 22, 28, .08);
+  box-shadow: 0 10px 30px rgba(20, 22, 28, .06);
+}
+html.theme-light .package { background: linear-gradient(150deg, rgba(46,123,255,.05), rgba(229,35,47,.05)), #fff; }
+html.theme-light .offices-panel {
+  background: radial-gradient(circle at 0% 0%, rgba(229,35,47,.07), transparent 45%),
+              radial-gradient(circle at 100% 100%, rgba(46,123,255,.07), transparent 45%), #fff;
+}
+html.theme-light .office { background: var(--black); border-color: rgba(20, 22, 28, .1); }
+html.theme-light .cta-band {
+  background: radial-gradient(circle at 0% 0%, rgba(229,35,47,.14), transparent 50%),
+              radial-gradient(circle at 100% 100%, rgba(46,123,255,.14), transparent 50%), #fff;
+  border-color: rgba(20, 22, 28, .08); box-shadow: 0 10px 30px rgba(20, 22, 28, .06);
+}
+html.theme-light .stop-media { border-color: rgba(20, 22, 28, .08); box-shadow: 0 12px 34px rgba(20, 22, 28, .12); }
+
+/* Roadmap */
+html.theme-light .road-svg .asphalt { stroke: #3a3f4b; }
+html.theme-light .road-svg .edge { opacity: .18; }
+html.theme-light .stop-marker { color: var(--white); background: #fff; }
+html.theme-light .stop.is-visible .stop-marker { color: #fff; }
+html.theme-light .no-js .road::after { background: repeating-linear-gradient(180deg, rgba(20,22,28,.5) 0 14px, transparent 14px 32px); }
+
+/* Form fields */
+html.theme-light input, html.theme-light select, html.theme-light textarea { background: #fff; border-color: rgba(20, 22, 28, .18); }
+html.theme-light .logo-mark, html.theme-light .persona .avatar { color: #fff; }

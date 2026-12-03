@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="contact.title">Kontakt | FormFix</title>
+  <meta name="description" content="Kontakt zu FormFix in Bremen: Hilfe bei Ämtern, Formularen und Terminen auf Deutsch, Englisch und Albanisch.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/theme-light.css">
+  <script>try{if(localStorage.getItem("formfix-theme")==="light")document.documentElement.classList.add("theme-light")}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="index.html"><span class="logo-mark">F</span><span>Form<span class="fix">Fix</span></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menü">☰</button>
+    <nav class="nav" id="nav">
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">Start</a></li>
+        <li><a href="ihr-weg.html" data-i18n="nav.journey">Ihr Weg</a></li>
+        <li><a href="kontakt.html" aria-current="page" data-i18n="nav.contact">Kontakt</a></li>
+      </ul>
+      <div class="lang-switch" role="group" aria-label="Sprache / Language / Gjuha">
+        <button type="button" data-lang="de">DE</button>
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="sq">AL</button>
+      </div>
+      <button type="button" class="theme-toggle" aria-label="Hell / Dunkel">☀</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <span class="kicker" data-i18n="contact.kicker">Kontakt</span>
+      <h1 style="font-size:clamp(2.2rem,5vw,3.6rem)" data-i18n="contact.h1">Schreiben Sie uns. Wir melden uns schnell.</h1>
+      <p data-i18n="contact.lead">Erzählen Sie uns kurz, worum es geht. Wir antworten innerhalb von 24 Stunden auf Deutsch, Englisch oder Albanisch.</p>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:3rem">
+    <div class="container contact-grid">
+      <!-- Contact data (MUSTER / placeholder) -->
+      <aside class="contact-card reveal">
+        <div class="contact-photo"><img src="assets/img/kontakt-buero.jpg" alt="Unser Büro in Bremen" loading="lazy"></div>
+        <span class="muster">MUSTER</span>
+        <h3 data-i18n="cdata.h">So erreichen Sie uns</h3>
+        <ul class="contact-list">
+          <li><span class="ci">📍</span><div><small data-i18n="cdata.address">Adresse</small>FormFix<br>Musterstraße 1<br>28195 Bremen</div></li>
+          <li><span class="ci">📞</span><div><small data-i18n="cdata.phone">Telefon</small><a href="tel:+4942100000000">+49 421 000 000 00</a></div></li>
+          <li><span class="ci">✉️</span><div><small data-i18n="cdata.email">E-Mail</small><a href="mailto:info@formfix-muster.de">info@formfix-muster.de</a></div></li>
+          <li><span class="ci">🕘</span><div><small data-i18n="cdata.hours">Öffnungszeiten</small><span data-i18n="cdata.hoursval">Mo bis Fr, 9:00 bis 18:00 Uhr</span></div></li>
+        </ul>
+      </aside>
+
+      <!-- Contact form -->
+      <div class="contact-card reveal">
+        <h3 data-i18n="form.h">Kontaktformular</h3>
+        <!-- To activate: set data-endpoint to your form service URL (e.g. Formspree). -->
+        <form id="contact-form" data-endpoint="" novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="f-name" data-i18n="form.name">Name</label>
+              <input id="f-name" name="name" type="text" required autocomplete="name" data-i18n-placeholder="form.name.ph" placeholder="Max Mustermann">
+            </div>
+            <div class="field">
+              <label for="f-email" data-i18n="form.email">E-Mail</label>
+              <input id="f-email" name="email" type="email" required autocomplete="email" data-i18n-placeholder="form.email.ph" placeholder="name@beispiel.de">
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="f-phone" data-i18n="form.phone">Telefon (optional)</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+49 …">
+            </div>
+            <div class="field">
+              <label for="f-lang" data-i18n="form.lang">Bevorzugte Sprache</label>
+              <select id="f-lang" name="language">
+                <option value="de">Deutsch</option>
+                <option value="en">English</option>
+                <option value="sq">Shqip</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-msg" data-i18n="form.msg">Ihr Anliegen</label>
+            <textarea id="f-msg" name="message" required data-i18n-placeholder="form.msg.ph" placeholder="Worum geht es? z. B. Brief vom Jobcenter, Anmeldung, Aufenthaltserlaubnis …"></textarea>
+          </div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label class="checkbox">
+            <input type="checkbox" name="consent" required>
+            <span data-i18n="form.consent">Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage gespeichert werden. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span>
+          </label>
+          <button class="btn btn-primary" type="submit" data-i18n="form.submit">Nachricht senden</button>
+          <div class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© 2026 FormFix · Bremen</span>
+    <nav>
+      <a href="impressum.html" data-i18n="footer.imprint">Impressum</a>
+      <a href="datenschutz.html" data-i18n="footer.privacy">Datenschutz</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

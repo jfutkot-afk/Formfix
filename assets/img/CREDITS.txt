@@ -1,0 +1,12 @@
+All photos: Unsplash (https://unsplash.com/license) – free for commercial use, no attribution required.
+hero-bremen-night.jpg   https://unsplash.com/s/photos/bremen-germany  (photo-1706650622188)
+step1-gespraech.jpg     https://unsplash.com/photos/two-business-people-reviewing-documents-together-8k5j5z6ZYT4
+step2-termin.jpg        https://unsplash.com/s/photos/calendars        (photo-1769596722510)
+step3-dokumente.jpg     https://unsplash.com/photos/woman-signing-on-white-printer-paper-beside-woman-about-to-touch-the-documents-HJckKnwCXxQ
+step4-begleitung.jpg    https://unsplash.com/s/photos/bremen-germany  (photo-1666181526841)
+kontakt-weser.jpg       https://unsplash.com/s/photos/bremen          (photo-1713626488763)
+step4-finanzamt-bremen.jpg  "Finanzamt (Haus des Reichs) in Bremen, 2023" by JoachimKohler-HB, CC BY-SA 4.0
+                            https://commons.wikimedia.org/wiki/File:Finanzamt_(Haus_des_Reichs)_in_Bremen,_2023.jpg
+                            -> Attribution REQUIRED (shown as caption on ihr-weg.html)
+kontakt-buero.jpg       Own photo (FormFix office) – provided by owner
+step1-denis.jpg         Photo provided by owner (retouched: crop, tone, grain) – needs the pictured person's consent
